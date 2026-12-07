@@ -4,7 +4,7 @@
 
 <br/>
 
-[![~/portfolio](https://img.shields.io/badge/~%2Fportfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=7ee787)](https://parsakhosravani.vercel.app)
+[![~/portfolio](https://img.shields.io/badge/~%2Fportfolio-0d1117?style=for-the-badge&logo=github&logoColor=7ee787)](https://parsakhosravani.github.io/parsa/)
 [![~/linkedin](https://img.shields.io/badge/~%2Flinkedin-0d1117?style=for-the-badge&logo=linkedin&logoColor=79c0ff)](https://www.linkedin.com/in/parsakhosravani/)
 [![~/mail](https://img.shields.io/badge/~%2Fmail-0d1117?style=for-the-badge&logo=gmail&logoColor=ffa657)](mailto:parsakhosravani@gmail.com)
 [![~/x](https://img.shields.io/badge/~%2Fx-0d1117?style=for-the-badge&logo=x&logoColor=e6edf3)](https://x.com/parsakhosravan1)
